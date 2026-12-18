@@ -1,0 +1,4 @@
+# Instructions
+1. Run python script to query chart API.
+2. Parse exact revenue values for all 12 dates.
+3. Publish JSON result to GitHub repository.
